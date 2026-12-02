@@ -81,6 +81,14 @@ window.VIDEOS = [
     poster: 'media/human-nature-effects.jpg',
     desc: '横屏 1920x1080 特效大片，1分21秒。你的决定，真的是理性的吗？',
     date: '2026-11'
+  },
+
+  {
+    title: '佐助日配电影大片 · 定制BGM版',
+    src: 'media/sasuke-voice-film.mp4',
+    poster: 'media/sasuke-voice-film.jpg',
+    desc: '横屏 1920x1080，1分47秒。你的声音，真的只属于你吗？',
+    date: '2026-12'
   }
 
   // ====== 模板：复制一段改文件名即可 ======
